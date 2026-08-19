@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "deloitte-test-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/deloitteTest/DeloitteTestWebPart.js",
+          "manifest": "./src/webparts/deloitteTest/DeloitteTestWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "DeloitteTestWebPartStrings": "lib/webparts/deloitteTest/loc/{locale}.js"
+  }
+}
