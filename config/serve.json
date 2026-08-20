@@ -1,6 +1,6 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
-  "port": 4321,
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/serve.schema.json",
   "https": true,
-  "initialPage": "https://prajaktadev.sharepoint.com/_layouts/15/workbench.aspx"
+  "port": 4321,
+  "initialPage": "https://{tenantDomain}/_layouts/15/workbench.aspx"
 }
